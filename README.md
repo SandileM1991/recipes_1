@@ -5,3 +5,4 @@ This repository is to create a project about the guacamole
 ## Instructions
 - get avocado
 - get coriander
+- get tomatoes
