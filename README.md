@@ -1,2 +1,5 @@
-# recipes_1
-This repo for the carpentries tutorial
+# RECIPIES
+This repository is to create a project about the guacamole
+- I love guac
+
+## Instructions
